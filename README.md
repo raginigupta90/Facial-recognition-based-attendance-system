@@ -1,29 +1,30 @@
-Facial Recognition Based Attendance System
-Overview
+**Facial Recognition Based Attendance System**
+
+# Overview
 
 This project is a Facial Recognition-Based Attendance System that automates the process of marking attendance using facial recognition technology. It captures live video through a webcam, detects and recognizes faces in real-time, and marks attendance automatically, eliminating the need for manual methods.
 
-Features
+# Features
 
-Real-time face detection and recognition.
+1.Real-time face detection and recognition.
 
-Automatic attendance marking with timestamp.
+2.Automatic attendance marking with timestamp.
 
-Stores attendance in a CSV/Excel file for easy record keeping.
+3.Stores attendance in a CSV/Excel file for easy record keeping.
 
-User-friendly interface for adding new faces to the database.
+4.User-friendly interface for adding new faces to the database.
 
-High accuracy with OpenCV and face recognition libraries.
+5.High accuracy with OpenCV and face recognition libraries.
 
-Technologies Used
+# Technologies Used
 
-Programming Language: Python
+1.Programming Language: Python
 
-Libraries: OpenCV, face_recognition, NumPy, Pandas, datetime
+2.Libraries: OpenCV, face_recognition, NumPy, Pandas, datetime
 
-Database: CSV/Excel-based storage (can be extended to SQL/NoSQL)
+3.Database: CSV/Excel-based storage (can be extended to SQL/NoSQL)
 
-Installation
+# Installation
 
 Clone this repository:
 
@@ -31,23 +32,23 @@ git clone https://github.com/your-username/facial-recognition-attendance.git
 cd facial-recognition-attendance
 
 
-Install dependencies:
+# Install dependencies:
 
 pip install -r requirements.txt
 
 
 Ensure a working webcam is connected to your system.
 
-Usage
+# Usage
 
 Add images of individuals to the images/ folder with their names as filenames (e.g., John_Doe.jpg).
 
-Run the program:
+# Run the program:
 
-python attendance.py
+python main.py
 
 
-The system will start the webcam, detect faces, and mark attendance automatically in attendance.csv.
+# The system will start the webcam, detect faces, and mark attendance automatically in attendance.csv.
 
 Facial_Recognition_Attendance_System/
 │
@@ -81,13 +82,13 @@ Facial_Recognition_Attendance_System/
 └── venv/                        # Virtual environment (if used)
 
 
-Future Enhancements
+# Future Enhancements
 
-Integration with cloud-based databases.
+1. Integration with cloud-based databases.
 
-Multi-camera support for large classrooms.
+2. Multi-camera support for large classrooms.
 
-Notification system via email or SMS.
+3. Notification system via email or SMS.
 
-Enhanced GUI with authentication features.
+4. Enhanced GUI with authentication features.
 
